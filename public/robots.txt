@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://huber.dakidarts.com/sitemap.xml

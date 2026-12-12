@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Installation - HUBer documentation</title>
+<meta name="description" content="Install HUBer locally with a virtualenv, environment file, migrations, demo seed and the Django development server.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://huber.dakidarts.com/installation.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HUBer documentation">
+<meta property="og:title" content="Installation - HUBer documentation">
+<meta property="og:description" content="Install HUBer locally with a virtualenv, environment file, migrations, demo seed and the Django development server.">
+<meta property="og:url" content="https://huber.dakidarts.com/installation.html">
+<meta property="og:image" content="https://huber.dakidarts.com/assets/img/home-light.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap">
+<script>try{var t=localStorage.getItem('huber-docs-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="stylesheet" href="assets/docs.css">
+</head>
+<body class="docs" data-page="installation.html">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-inner">
+    <button class="icon-btn mobile-toggle" type="button" data-nav-toggle aria-label="Open documentation menu" aria-controls="docsNav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+    <a class="brand" href="index.html" aria-label="HUBer documentation home"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="currentColor"/><path d="M20 17v30M44 17v30M20 32h24" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/></svg><span>HUBer</span><small>Documentation</small></a>
+    <nav class="topnav" aria-label="Primary"><a href="features.html" class="">Features</a><a href="index.html#manual" class="">Manual</a><a href="deployment.html" class="">Deploy</a><a class="demo" href="https://demo-huber.dakidarts.com" target="_blank" rel="noopener">Live demo <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></nav>
+    <div class="top-actions">
+      <button class="icon-btn" type="button" data-search-open aria-label="Search documentation" title="Search (Cmd+K)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg></button>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle color theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></button>
+      <a class="btn btn-primary btn-sm" href="https://dakidarts.com/shop/huber/" target="_blank" rel="noopener">Buy HUBer</a>
+    </div>
+  </div>
+</header><div class="shell"><aside class="side" id="docsNav" aria-label="Documentation navigation">
+      <div class="side-head"><span>Manual</span><button class="icon-btn side-close" type="button" data-nav-close aria-label="Close menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"></path></svg></button></div>
+      <button class="side-search" type="button" data-search-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg><span>Search the manual</span><kbd>Cmd K</kbd></button>
+      <div class="side-group"><p class="side-label">Start here</p><nav class="side-nav" aria-label="Start here"><a href="index.html">Overview</a><a href="installation.html" class="active">Installation</a><a href="customizing.html">Customizing</a></nav></div><div class="side-group"><p class="side-label">Product</p><nav class="side-nav" aria-label="Product"><a href="features.html">Features</a><a href="content-studio.html">Content Studio</a><a href="console.html">Staff console</a><a href="directory.html">Directory and shop</a><a href="email-studio.html">Email Studio</a></nav></div><div class="side-group"><p class="side-label">Operate</p><nav class="side-nav" aria-label="Operate"><a href="members.html">Members and auth</a><a href="commerce.html">Commerce</a><a href="deployment.html">Deployment</a><a href="licensing.html">Licensing</a></nav></div>
+      <div class="side-card"><strong>Try the live demo</strong><p>Walk the directory, studio, console and email editor with seeded data.</p><a href="https://demo-huber.dakidarts.com" target="_blank" rel="noopener">Open the demo <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
+      <div class="side-meta"><span>v1.0.0</span><span>dakidarts edition</span></div>
+    </aside>
+    <div class="nav-scrim" data-nav-close aria-hidden="true"></div><div class="content"><h1>Installation</h1>
+<p class="lede">A fresh install takes a few minutes. HUBer runs on SQLite out of the box and switches to PostgreSQL with environment variables.</p>
+
+<h2 id="requirements">Requirements</h2>
+<ul class="checks">
+  <li><i>✓</i> Python 3.12 or newer (developed on 3.14)</li>
+  <li><i>✓</i> pip and a virtualenv</li>
+  <li><i>✓</i> SQLite for development, PostgreSQL for production</li>
+  <li><i>✓</i> Optional: Redis, S3-compatible storage, CloudFront</li>
+</ul>
+
+<h2 id="quick-start">Quick start</h2>
+<pre><code>python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+cp .env.example .env
+.venv/bin/python manage.py migrate
+.venv/bin/python manage.py seed_huber
+.venv/bin/python manage.py runserver</code></pre>
+<p>Open <code>http://127.0.0.1:8000/</code>. The seed command is idempotent; run it again safely, or pass <code>--reset</code> to recreate the demo pages and <code>--password</code> to choose the demo password.</p>
+
+<h2 id="demo-accounts">Demo accounts</h2>
+<table class="table">
+  <thead><tr><th>Email</th><th>Role</th><th>Use it for</th></tr></thead>
+  <tbody>
+    <tr><td><code>admin@huber.directory</code></td><td>Staff / superuser</td><td>The console, Content Studio and Email Studio</td></tr>
+    <tr><td><code>maya@lumencoffee.example</code></td><td>Business lister</td><td>Vendor dashboard and owned listings</td></tr>
+    <tr><td><code>andre@silvahomes.example</code></td><td>Business lister</td><td>A second owner with services</td></tr>
+    <tr><td><code>priya@studiobloom.example</code></td><td>Business lister</td><td>Studio products and services</td></tr>
+    <tr><td><code>jordan@example.com</code></td><td>Member</td><td>Saved items and reviews</td></tr>
+  </tbody>
+</table>
+<div class="callout callout--warning"><strong>Change every demo password before going live.</strong> The seed password is meant for a local or demo environment only.</div>
+
+<h2 id="environment">Environment variables</h2>
+<table class="table">
+  <thead><tr><th>Name</th><th>Default</th><th>What it does</th></tr></thead>
+  <tbody>
+    <tr><td><code>HUBER_ENV</code></td><td><code>development</code></td><td>Enables production defaults when set to <code>production</code></td></tr>
+    <tr><td><code>DJANGO_SECRET_KEY</code></td><td>insecure dev key</td><td>Must be a long random value in production</td></tr>
+    <tr><td><code>DJANGO_DEBUG</code></td><td><code>true</code> outside production</td><td>Turns detailed errors on or off</td></tr>
+    <tr><td><code>DJANGO_ALLOWED_HOSTS</code></td><td><code>localhost,127.0.0.1</code></td><td>Comma separated hostnames</td></tr>
+    <tr><td><code>SITE_URL</code></td><td><code>http://localhost:8000</code></td><td>Canonical base used by seeds and absolute links</td></tr>
+    <tr><td><code>POSTGRES_DB</code></td><td>empty</td><td>When set, PostgreSQL replaces SQLite</td></tr>
+    <tr><td><code>REDIS_URL</code></td><td>empty</td><td>Switch the cache to Redis</td></tr>
+    <tr><td><code>HUBER_FIELD_ENCRYPTION_KEY</code></td><td>empty</td><td>Encrypts provider secrets stored in the database</td></tr>
+    <tr><td><code>HUBER_EDITION</code></td><td><code>dakidarts</code></td><td>Fallback edition; the compiled <code>config/edition.py</code> marker wins</td></tr>
+    <tr><td><code>DAKIDARTS_LICENSEHUB_URL</code></td><td><code>https://dakidarts.com</code></td><td>LicenseHub base URL for the Dakidarts edition</td></tr>
+  </tbody>
+</table>
+
+<h2 id="first-steps">First steps after install</h2>
+<ol>
+  <li>Sign in as the staff account and open <a href="console.html">the console</a>.</li>
+  <li>Go to <strong>Settings → Brand</strong> and replace the demo name, emails, phone and address.</li>
+  <li>Open <strong>Settings → Theme</strong> and adjust the light/dark tokens and fonts.</li>
+  <li>Open <strong>Content Studio</strong> and edit the home page; publish when happy.</li>
+  <li>Create a payment provider and an email provider before taking real orders.</li>
+  <li>Activate your LicenseHub key on the Dakidarts edition.</li>
+</ol>
+
+<h2 id="tests">Run the tests</h2>
+<pre><code>.venv/bin/python manage.py check
+.venv/bin/python manage.py test tests</code></pre>
+<p>The suite covers auth, the CMS registry and renderer, studio APIs, directory flows, commerce, services, email, payments and webhooks, licensing, media and console moderation.</p><nav class="pager" aria-label="Manual pages"><a href="index.html"><span>Previous</span>Overview</a><a href="customizing.html"><span>Next</span>Customizing</a></nav></div></div><footer class="footer">
+      <div class="footer-inner">
+        <span>&copy; 2026 Dakidarts. HUBer is a Dakidarts product. Built with Django.</span>
+        <div class="footer-links"><a href="index.html">Overview</a><a href="features.html">Features</a><a href="deployment.html">Deployment</a><a href="licensing.html">Licensing</a><a href="https://demo-huber.dakidarts.com" target="_blank" rel="noopener">Demo</a><a href="https://dakidarts.com/shop/huber/" target="_blank" rel="noopener">Buy</a></div>
+      </div>
+    </footer>
+    <div class="lightbox" id="lightbox" hidden><button class="lightbox-close" type="button" data-lightbox-close aria-label="Close image">&times;</button><img src="" alt=""><div class="lightbox-caption"></div></div>
+    <div class="search-modal" id="search-modal" hidden><div class="search-card"><input type="search" placeholder="Search pages and sections..." aria-label="Search documentation"><div class="search-results"></div></div></div>
+    <script id="search-index" type="application/json">[{"title": "Members and auth", "section": "Members and auth", "url": "members.html", "keywords": "UUID accounts, email login, social providers, security telemetry and notification preferences."}, {"title": "Members and auth", "section": "Accounts", "url": "members.html#accounts", "keywords": ""}, {"title": "Members and auth", "section": "Social sign-in", "url": "members.html#oauth", "keywords": ""}, {"title": "Members and auth", "section": "Notifications", "url": "members.html#notifications", "keywords": ""}, {"title": "Members and auth", "section": "Account pages", "url": "members.html#account-pages", "keywords": ""}, {"title": "Commerce", "section": "Commerce", "url": "commerce.html", "keywords": "Products, cart, coupons, Stripe, PayPal and Flutterwave checkout, signed webhooks, receipts and downloads."}, {"title": "Commerce", "section": "Checkout flow", "url": "commerce.html#flow", "keywords": ""}, {"title": "Commerce", "section": "Gateways", "url": "commerce.html#gateways", "keywords": ""}, {"title": "Commerce", "section": "Downloads and receipts", "url": "commerce.html#downloads", "keywords": ""}, {"title": "Commerce", "section": "Coupons", "url": "commerce.html#coupons", "keywords": ""}, {"title": "Deployment", "section": "Deployment", "url": "deployment.html", "keywords": "Deploy HUBer to a VPS with gunicorn on port 8057, nginx for the demo and docs domains, cron and production environment variables."}, {"title": "Deployment", "section": "VPS layout", "url": "deployment.html#layout", "keywords": ""}, {"title": "Deployment", "section": "Release commands", "url": "deployment.html#commands", "keywords": ""}, {"title": "Deployment", "section": "Gunicorn unit", "url": "deployment.html#gunicorn", "keywords": ""}, {"title": "Deployment", "section": "Nginx", "url": "deployment.html#nginx", "keywords": ""}, {"title": "Deployment", "section": "Production environment", "url": "deployment.html#env", "keywords": ""}, {"title": "Deployment", "section": "Cron", "url": "deployment.html#cron", "keywords": ""}, {"title": "Deployment", "section": "Health and checks", "url": "deployment.html#health", "keywords": ""}, {"title": "Licensing", "section": "Licensing", "url": "licensing.html", "keywords": "Dakidarts LicenseHub enforcement, the Codester edition and the read-only demo edition."}, {"title": "Licensing", "section": "How enforcement works", "url": "licensing.html#enforcement", "keywords": ""}, {"title": "Licensing", "section": "LicenseHub", "url": "licensing.html#hub", "keywords": ""}, {"title": "Licensing", "section": "Activating", "url": "licensing.html#activate", "keywords": ""}, {"title": "Licensing", "section": "Commands", "url": "licensing.html#commands", "keywords": ""}, {"title": "Features", "section": "Features", "url": "features.html", "keywords": "Everything included in HUBer - directory, Content Studio, commerce, services, email, members, console, media, analytics and licensing."}, {"title": "Features", "section": "Directory and discovery", "url": "features.html#directory", "keywords": ""}, {"title": "Features", "section": "Content Studio", "url": "features.html#content-studio", "keywords": ""}, {"title": "Features", "section": "Shop, cart and payments", "url": "features.html#commerce", "keywords": ""}, {"title": "Features", "section": "Services and delivery workspaces", "url": "features.html#services", "keywords": ""}, {"title": "Features", "section": "Email and marketing", "url": "features.html#email", "keywords": ""}, {"title": "Features", "section": "Members, auth and notifications", "url": "features.html#members", "keywords": ""}, {"title": "Features", "section": "Staff console and vendor dashboard", "url": "features.html#console", "keywords": ""}, {"title": "Features", "section": "Platform", "url": "features.html#platform", "keywords": ""}, {"title": "Content Studio", "section": "Content Studio", "url": "content-studio.html", "keywords": "How HUBer's block-based Content Studio works - registry, drafts, revisions, previews, scheduling and translations."}, {"title": "Content Studio", "section": "The editor", "url": "content-studio.html#anatomy", "keywords": ""}, {"title": "Content Studio", "section": "Pages", "url": "content-studio.html#pages", "keywords": ""}, {"title": "Content Studio", "section": "Draft, preview, publish", "url": "content-studio.html#lifecycle", "keywords": ""}, {"title": "Content Studio", "section": "The section registry", "url": "content-studio.html#registry", "keywords": ""}, {"title": "Content Studio", "section": "Editor API", "url": "content-studio.html#api", "keywords": ""}, {"title": "Content Studio", "section": "Translating content", "url": "content-studio.html#translations", "keywords": ""}, {"title": "Staff console", "section": "Staff console", "url": "console.html", "keywords": "The HUBer staff console and vendor dashboard - overview, settings tabs, paginated lists with thumbnails, moderation, media, analytics and workbenches."}, {"title": "Staff console", "section": "Overview", "url": "console.html#overview", "keywords": ""}, {"title": "Staff console", "section": "Lists", "url": "console.html#lists", "keywords": ""}, {"title": "Staff console", "section": "Settings workbench", "url": "console.html#settings", "keywords": ""}, {"title": "Staff console", "section": "Media library", "url": "console.html#media", "keywords": ""}, {"title": "Staff console", "section": "Vendor dashboard", "url": "console.html#vendor", "keywords": ""}, {"title": "Staff console", "section": "Workbenches", "url": "console.html#workbenches", "keywords": ""}, {"title": "Directory and shop", "section": "Directory and shop", "url": "directory.html", "keywords": "Listings, products, services, projects and the journal - the public content modules of HUBer."}, {"title": "Directory and shop", "section": "Listings", "url": "directory.html#listings", "keywords": ""}, {"title": "Directory and shop", "section": "Products", "url": "directory.html#products", "keywords": ""}, {"title": "Directory and shop", "section": "Services and projects", "url": "directory.html#services", "keywords": ""}, {"title": "Directory and shop", "section": "The journal", "url": "directory.html#journal", "keywords": ""}, {"title": "Directory and shop", "section": "Shared plumbing", "url": "directory.html#shared", "keywords": ""}, {"title": "Email Studio", "section": "Email Studio", "url": "email-studio.html", "keywords": "Design email templates with the block editor, send campaigns and manage SMTP or third-party email providers."}, {"title": "Email Studio", "section": "The editor", "url": "email-studio.html#editor", "keywords": ""}, {"title": "Email Studio", "section": "Campaigns", "url": "email-studio.html#campaigns", "keywords": ""}, {"title": "Email Studio", "section": "Email providers", "url": "email-studio.html#providers", "keywords": ""}, {"title": "Email Studio", "section": "Audience", "url": "email-studio.html#audience", "keywords": ""}, {"title": "Overview", "section": "Overview", "url": "index.html", "keywords": "HUBer is a complete Django local directory platform: dynamic branding, a block-based Content Studio, directory, commerce, services, Email Studio and a staff console."}, {"title": "Installation", "section": "Installation", "url": "installation.html", "keywords": "Install HUBer locally with a virtualenv, environment file, migrations, demo seed and the Django development server."}, {"title": "Installation", "section": "Requirements", "url": "installation.html#requirements", "keywords": ""}, {"title": "Installation", "section": "Quick start", "url": "installation.html#quick-start", "keywords": ""}, {"title": "Installation", "section": "Demo accounts", "url": "installation.html#demo-accounts", "keywords": ""}, {"title": "Installation", "section": "Environment variables", "url": "installation.html#environment", "keywords": ""}, {"title": "Installation", "section": "First steps after install", "url": "installation.html#first-steps", "keywords": ""}, {"title": "Installation", "section": "Run the tests", "url": "installation.html#tests", "keywords": ""}, {"title": "Customizing", "section": "Customizing", "url": "customizing.html", "keywords": "Rebrand HUBer from the Settings workbench - brand facts, theme tokens, navigation, translations, storage and new CMS sections."}, {"title": "Customizing", "section": "Brand and contact facts", "url": "customizing.html#brand", "keywords": ""}, {"title": "Customizing", "section": "Theme tokens and fonts", "url": "customizing.html#theme", "keywords": ""}, {"title": "Customizing", "section": "Navigation, header and footer", "url": "customizing.html#navigation", "keywords": ""}, {"title": "Customizing", "section": "Translations", "url": "customizing.html#translations", "keywords": ""}, {"title": "Customizing", "section": "Add a new section", "url": "customizing.html#sections", "keywords": ""}, {"title": "Customizing", "section": "Storage and CDN", "url": "customizing.html#storage", "keywords": ""}, {"title": "Customizing", "section": "Adding a language", "url": "customizing.html#languages", "keywords": ""}, {"title": "Page not found", "section": "Page not found", "url": "404.html", "keywords": "The page you were looking for is not here."}]</script>
+    <script src="assets/docs.js"></script>
+  </body>
+</html>
